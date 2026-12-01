@@ -154,10 +154,12 @@
 
 ### 5-3. 残っていること（直していない）
 
+2026/11/28 時点の一覧です。あとで解消した行は、「扱い」に日付を書き足しています（行番号は、当時のファイルのものです）。
+
 | 何が | どこ | 扱い |
 |:--|:--|:--|
-| 「`--seed` は付けません」が、新しい CLAUDE.md の `migrate:fresh --seed` と食い違う | ルートの `README.md:83` | この日は触らないと決めた |
-| 「Laravelの初期画面が出れば準備完了」が古い（いまは `/` がログイン画面に移る） | ルートの `README.md:80` | 気づいたが直していない |
+| 「`--seed` は付けません」が、新しい CLAUDE.md の `migrate:fresh --seed` と食い違う | ルートの `README.md:83` | この日は触らないと決めた。**2026/12/01 に解消**（README を書き直し、手順を `migrate --seed` にした） |
+| 「Laravelの初期画面が出れば準備完了」が古い（いまは `/` がログイン画面に移る） | ルートの `README.md:80` | 気づいたが直していない。**2026/12/01 に解消**（README を書き直し、「ログインの画面が出れば準備完了」にした） |
 | 新しい機能（#8 以降）が、どの実装単位に当たるかの決めが無い（スキルは実装単位 1〜7 を前提にしている） | `.claude/skills/` の5つ | 判定できないまま。決めていない |
 | 作らないものの名残り（認証メールのリスナー、`config/auth.php` の `password_reset_tokens`、User の `Notifiable`、`resources/js/`、無効の `BroadcastServiceProvider`） | `app/Providers/EventServiceProvider.php:19`、`config/auth.php:98` ほか | どれも動かないので、設計書もコードも変えていない |
 | CRUD 表の F-20・F-22 の channel_user が空欄 | `data.md` 3章 | 見られるかの確認は F-14・F-21 の側で済んでいるので、そのまま |
